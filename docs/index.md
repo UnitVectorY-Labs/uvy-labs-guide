@@ -18,6 +18,7 @@ Some of the projects are available as web pages hosted under `unitvectorylabs.co
 - [GCP Service Catalog](https://gcp-service-catalog.unitvectorylabs.com/)
 - [DNS CAA Catalog](https://dns-caa-catalog.unitvectorylabs.com/)
 - [CertSummary](https://certsummary.unitvectorylabs.com/)
+- [Cert Observatory](https://cert-observatory.unitvectory-labs.net/)
 
 ## 👨‍💻 Developer Tools
 
