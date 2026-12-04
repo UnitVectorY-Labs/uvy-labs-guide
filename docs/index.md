@@ -19,6 +19,7 @@ Some of the projects are available as web pages hosted under `unitvectorylabs.co
 - [DNS CAA Catalog](https://dns-caa-catalog.unitvectorylabs.com/)
 - [CertSummary](https://certsummary.unitvectorylabs.com/)
 - [Cert Observatory](https://cert-observatory.unitvectory-labs.net/)
+- [Post-Quantum Observatory](https://post-quantum-observatory.unitvectory-labs.net/)
 
 ## 👨‍💻 Developer Tools
 

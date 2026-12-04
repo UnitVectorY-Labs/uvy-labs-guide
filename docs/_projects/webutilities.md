@@ -15,6 +15,8 @@ The following are simple utilities that are helpful with web development.
 
 [dns-caa-catalog](https://github.com/UnitVectorY-Labs/dns-caa-catalog): Tracks CAA DNS configurations across top websites to surface insights on certificate issuance policies.
 
+[post-quantum-observatory](https://github.com/UnitVectorY-Labs/post-quantum-observatory): Surveys TLS post-quantum key exchange and signature algorithm adoption across popular domains on the Internet.
+
 ## Tools
 
 [cert-observatory](https://github.com/UnitVectorY-Labs/cert-observatory): Fetches the TLS certificate chain presented by a domain and renders each certificate in an easy-to-inspect format with decoded details and raw PEM.
