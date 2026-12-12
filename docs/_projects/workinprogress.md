@@ -18,3 +18,5 @@ The following applications are not yet ready for use and are [![Work In Progress
 [datacur8](https://github.com/UnitVectorY-Labs/datacur8): A config-driven CLI that validates and enforces cross-file integrity for structured JSON, JSONL/NDJSON, YAML, CSV/TSV, HCL, and TOML datasets in a repo, then can export compiled outputs and deterministically tidy files for stable diffs.
 
 [remventory](https://github.com/UnitVectorY-Labs/remventory): A personal inventory system powered by LLMs to aid in searching and inventorying.
+
+[ghprdashboard](https://github.com/UnitVectorY-Labs/ghprdashboard): Real-time visibility into GitHub Pull Requests across repositories.

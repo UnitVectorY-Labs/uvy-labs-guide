@@ -23,6 +23,8 @@ The following are simple utilities that are helpful with web development.
 
 [certsummary](https://github.com/UnitVectorY-Labs/certsummary): A tool for securely decoding and inspecting SSL/TLS certificates directly in your web browser.
 
+[domobs](https://github.com/UnitVectorY-Labs/domobs): Inspect TLS capabilities, X.509 certificate chains, and post-quantum readiness for a domain.
+
 [oidcfinder](https://github.com/UnitVectorY-Labs/oidcfinder): Automates the discovery of OpenID Connect configuration URLs across list of domains.
 
 [oidc-hunter](https://github.com/UnitVectorY-Labs/oidc-hunter): An autonomous agent that discovers public OpenID Connect endpoints, verifies them, and maintains a reviewable candidate set for catalog inclusion.
@@ -38,3 +40,7 @@ The following are simple utilities that are helpful with web development.
 [goenvecho](https://github.com/UnitVectorY-Labs/goenvecho): Simple app that responds to GET requests with a JSON payload listing all environment variables.
 
 [hellorest](https://github.com/UnitVectorY-Labs/hellorest): A minimal Go API returning {"hello": "world"} on a GET / request deployed using a container
+
+## Containers
+
+[docker-caddy-acmeproxy](https://github.com/UnitVectorY-Labs/docker-caddy-acmeproxy): Multi-architecture Docker image for Caddy built with the caddy-dns/acmeproxy DNS-01 provider module.
