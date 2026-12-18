@@ -9,6 +9,8 @@ The following repositories are archived projects and are kept for reference only
 
 ## Applications
 
+[gcspdf2mdapi](https://github.com/UnitVectorY-Labs/gcspdf2mdapi): An API that converts PDFs stored in Google Cloud Storage to Markdown format using OCR or direct text extraction.
+
 [crossfiresync-firestore](https://github.com/UnitVectorY-Labs/crossfiresync-firestore): Reference implementation of a crossfiresync Firestore publisher, featuring Java code and deployment scripts for Cloud Functions.
 
 [crossfiresync-pubsub](https://github.com/UnitVectorY-Labs/crossfiresync-pubsub): Reference implementation of a crossfiresync Pub/Sub consumer, featuring Java code and deployment scripts for Cloud Functions.

@@ -47,8 +47,6 @@ The following applications primarily focus on Artificial Intelligence.
 
 [docker-kokoro](https://github.com/UnitVectorY-Labs/docker-kokoro): Offline CUDA-only Kokoro-82M OpenAI-compatible speech serving; native ARM64/AMD64 GHCR images
 
-[gcspdf2mdapi](https://github.com/UnitVectorY-Labs/gcspdf2mdapi): An API that converts PDFs stored in Google Cloud Storage to Markdown format using OCR or direct text extraction.
-
 ## Omarchy
 
 [omarchy-plugin-llama-swap](https://github.com/UnitVectorY-Labs/omarchy-plugin-llama-swap): Omarchy bar plugin for monitoring and controlling Llama Swap
