@@ -39,10 +39,6 @@ gh_edit_branch: "main"
 gh_edit_source: "docs"
 gh_edit_view_mode: "tree"
 
-# Repository-specific settings preserved from the previous configuration.
-# These are not yet expressible as gitrepoforge config keys, so this file
-# intentionally drifts from the docs/_config.yml template. See the
-# uvy-labs-guide gitrepoforge retrofit PR description for follow-ups.
 baseurl: /
 
 # Collections

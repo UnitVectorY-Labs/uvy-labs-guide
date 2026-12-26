@@ -8,3 +8,41 @@ config:
   docs:
     enabled: true
     domain: guide.unitvectorylabs.com
+    title: "UnitVectorY Labs"
+    config_extra: |-
+      baseurl: /
+
+      # Collections
+      collections:
+        bestpractices:
+          output: true
+          permalink: /:collection/:path/
+        uvyutilities:
+          output: true
+          permalink: /:collection/:path/
+        javadevelopment:
+          output: true
+          permalink: /:collection/:path/
+        tofudevelopment:
+          output: true
+          permalink: /:collection/:path/
+        projects:
+          output: true
+          permalink: /:collection/:path/
+      just_the_docs:
+        collections:
+          bestpractices:
+            name: Best Practices
+            nav_fold: false
+          uvyutilities:
+            name: UVY Utilities
+            nav_fold: false
+          javadevelopment:
+            name: Java Development
+            nav_fold: false
+          tofudevelopment:
+            name: Tofu Development
+            nav_fold: false
+          projects:
+            name: Projects
+            nav_fold: false
