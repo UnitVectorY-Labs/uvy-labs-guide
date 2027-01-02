@@ -20,3 +20,5 @@ The following applications are not yet ready for use and are [![Work In Progress
 [remventory](https://github.com/UnitVectorY-Labs/remventory): A personal inventory system powered by LLMs to aid in searching and inventorying.
 
 [ghprdashboard](https://github.com/UnitVectorY-Labs/ghprdashboard): Real-time visibility into GitHub Pull Requests across repositories.
+
+[squelchbeat](https://github.com/UnitVectorY-Labs/squelchbeat): Captures and transcribes digital radio transmissions (P25, DMR, NXDN) into an RF monitoring console and a chat-inspired talkgroup interface.
